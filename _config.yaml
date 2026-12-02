@@ -42,6 +42,12 @@ defaults:
     values:
       layout: member
 
+  # markdown files in /_pastcoremembers
+  - scope:
+      type: "pastcoremembers"
+    values:
+      layout: member
+
   # markdown files in /_posts
   - scope:
       type: "posts"
@@ -57,6 +63,9 @@ collections:
     output: true
   # generate page for past members
   pastmembers:
+    output: true
+  # generate page for past core members
+  pastcoremembers:
     output: true
   # generate page for each post
   posts:

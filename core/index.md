@@ -36,6 +36,12 @@ Our scientists and engineers bring deep expertise across genomics, multi-omics, 
 
 {% include section.html %}
 
+## {% include icon.html icon="fa-solid fa-graduation-cap" %}Core Alumni
+
+{% include list.html data="pastcoremembers" component="portrait" %}
+
+{% include section.html %}
+
 ## {% include icon.html icon="fa-solid fa-envelope" %}Contact
 Interested in working with the bioinformatics core?
 Our documentation site has everything PIs need to get started, including our services and how to submit a project.
