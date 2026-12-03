@@ -9,7 +9,7 @@ links:
   - aylarba
 ---
 
-Aylar Babaei is a Bioinformatics Scientist in the Brain Tumor Institute Bioinformatics Core at Children’s National Hospital (CNH).
+Aylar Babaei was a Bioinformatics Scientist in the Brain Tumor Institute Bioinformatics Core at Children’s National Hospital (CNH).
 
 Aylar joined the Bioinformatics Core after a year at CNH contributing to multiple computational pipelines for translational research efforts of the Center for Cancer and Immunology Research.
 These included HLA epitope prediction, noncanonical antigen discovery with Ribo-Seq, and  HLA typing.
