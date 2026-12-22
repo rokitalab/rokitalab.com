@@ -1222,36 +1222,6 @@
   plugin: pubmed.py
   file: pubmed.yaml
   category: target
-- id: pubmed:32291317
-  title: Telomere Maintenance Mechanisms Define Clinical Outcome in High-Risk Neuroblastoma.
-  authors:
-  - Balakrishna Koneru
-  - Gonzalo Lopez
-  - Ahsan Farooqi
-  - Karina L Conkrite
-  - Thinh H Nguyen
-  - Shawn J Macha
-  - Apexa Modi
-  - Jo Lynne Rokita
-  - Eduardo Urias
-  - Ashly Hindle
-  - Heather Davidson
-  - Kristyn Mccoy
-  - Jonas Nance
-  - Vanda Yazdani
-  - Meredith S Irwin
-  - Shengping Yang
-  - David A Wheeler
-  - John M Maris
-  - Sharon J Diskin
-  - C Patrick Reynolds
-  publisher: Cancer research
-  date: '2020-04-14'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/32291317
-  term: Rokita Jo[Author] OR Rokita JL[Author] OR Harenza Jo[Author]
-  plugin: pubmed.py
-  file: pubmed.yaml
-  category: biology
 - id: pubmed:32286315
   title: Epigenomic profiling of neuroblastoma cell lines.
   authors:
@@ -1323,35 +1293,6 @@
   plugin: pubmed.py
   file: pubmed.yaml
   category: biology
-- id: pubmed:31810498
-  title: Combined innate and adaptive immunotherapy overcomes resistance of immunologically
-    cold syngeneic murine neuroblastoma to checkpoint inhibition.
-  authors:
-  - Julie Voeller
-  - Amy K Erbe
-  - Jacob Slowinski
-  - Kayla Rasmussen
-  - Peter M Carlson
-  - Anna Hoefges
-  - Sabrina VandenHeuvel
-  - Ashley Stuckwisch
-  - Xing Wang
-  - Stephen D Gillies
-  - Ravi B Patel
-  - Alvin Farrel
-  - Jo Lynne Rokita
-  - John Maris
-  - Jacquelyn A Hank
-  - Zachary S Morris
-  - Alexander L Rakhmilevich
-  - Paul M Sondel
-  publisher: Journal for immunotherapy of cancer
-  date: '2019-12-06'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/31810498
-  term: Rokita Jo[Author] OR Rokita JL[Author] OR Harenza Jo[Author]
-  plugin: pubmed.py
-  file: pubmed.yaml
-  category: target
 - id: pubmed:31693904
   title: Genomic Profiling of Childhood Tumor Patient-Derived Xenograft Models to
     Enable Rational Clinical Trial Design.
@@ -1671,26 +1612,6 @@
   plugin: pubmed.py
   file: pubmed.yaml
   category: target
-- id: pubmed:28350380
-  title: Transcriptomic profiling of 39 commonly-used neuroblastoma cell lines.
-  authors:
-  - Jo Lynne Harenza
-  - Maura A Diamond
-  - Rebecca N Adams
-  - Michael M Song
-  - Heather L Davidson
-  - Lori S Hart
-  - Maiah H Dent
-  - Paolo Fortina
-  - C Patrick Reynolds
-  - John M Maris
-  publisher: Scientific data
-  date: '2017-03-28'
-  link: https://www.ncbi.nlm.nih.gov/pubmed/28350380
-  term: Rokita Jo[Author] OR Rokita JL[Author] OR Harenza Jo[Author]
-  plugin: pubmed.py
-  file: pubmed.yaml
-  category: resource
 - id: pubmed:28193036
   title: International Comparison of Enumeration-Based Quantification of DNA Copy-Concentration
     Using Flow Cytometric Counting and Digital Polymerase Chain Reaction.
@@ -1858,6 +1779,56 @@
   plugin: orcid.py
   file: orcid.yaml
   category: biology
+- id: doi:10.1158/0008-5472.CAN-19-3068
+  title: Telomere Maintenance Mechanisms Define Clinical Outcome in High-Risk Neuroblastoma
+  authors:
+  - Balakrishna Koneru
+  - Gonzalo Lopez
+  - Ahsan Farooqi
+  - Karina L. Conkrite
+  - Thinh H. Nguyen
+  - Shawn J. Macha
+  - Apexa Modi
+  - Jo Lynne Rokita
+  - Eduardo Urias
+  - Ashly Hindle
+  - Heather Davidson
+  - Kristyn Mccoy
+  - Jonas Nance
+  - Vanda Yazdani
+  - Meredith S. Irwin
+  - Shengping Yang
+  - David A. Wheeler
+  - John M. Maris
+  - Sharon J. Diskin
+  - C. Patrick Reynolds
+  publisher: Cancer Research
+  date: '2020-06-15'
+  link: https://doi.org/gsdpwn
+  orcid: 0000-0003-2171-3627
+  plugin: orcid.py
+  file: orcid.yaml
+  category: biology
+- id: doi:10.1038/sdata.2017.33
+  title: Transcriptomic profiling of 39 commonly-used neuroblastoma cell lines
+  authors:
+  - Jo Lynne Harenza
+  - Maura A. Diamond
+  - Rebecca N. Adams
+  - Michael M. Song
+  - Heather L. Davidson
+  - Lori S. Hart
+  - Maiah H. Dent
+  - Paolo Fortina
+  - C. Patrick Reynolds
+  - John M. Maris
+  publisher: Scientific Data
+  date: '2017-03-28'
+  link: https://doi.org/f9v8hh
+  orcid: 0000-0003-2171-3627
+  plugin: orcid.py
+  file: orcid.yaml
+  category: resource
 - id: doi:10.1111/gbb.12289
   title: "Identification of quantitative trait loci and candidate genes for an anxiolytic\u2010\
     like response to ethanol in<scp>BXD</scp>recombinant inbred strains"
