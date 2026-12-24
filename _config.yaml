@@ -99,3 +99,5 @@ exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - images/rokita-lab-logo/HANDOFF.md
+  - images/rokita-lab-logo/source
