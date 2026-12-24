@@ -3,6 +3,7 @@ title: The Rokita Lab
 subtitle: 
 description: 
 header: images/background_brighter.jpeg
+logo-text: false # name is already part of images/logo.svg
 footer: images/background_brighter.jpeg
 proofer: false
 
@@ -99,3 +100,5 @@ exclude:
   - README.md
   - LICENSE.md
   - CITATION.cff
+  - images/rokita-lab-logo/HANDOFF.md
+  - images/rokita-lab-logo/source

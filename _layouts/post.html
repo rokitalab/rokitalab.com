@@ -2,7 +2,9 @@
 layout: default
 ---
 
-{% include section.html background=page.image position=page.image-position %}
+{% assign background = page.image %}
+{% if page.image-background == false %}{% assign background = nil %}{% endif %}
+{% include section.html background=background position=page.image-position %}
 
 <h1 class="center">{{ page.title }}</h1>
 

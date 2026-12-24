@@ -2,7 +2,8 @@ name: on-pull-request
 run-name: on pull request activity
 
 on:
-  pull_request_target:
+  # github blocks pull_request_target on public repos by default
+  pull_request:
     types:
       - opened
       - reopened
@@ -14,7 +15,9 @@ permissions:
   pull-requests: write
 
 jobs:
+  # skip forks, whose read-only token can't push citations or previews
   update-citations:
+    if: github.event.pull_request.head.repo.full_name == github.repository
     uses: ./.github/workflows/update-citations.yaml
 
   build-preview:

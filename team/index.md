@@ -46,6 +46,10 @@ The Rokita Lab is a highly engaged and collaborative team united by a shared pas
 
 {% include figure.html image="/images/team/GFF.png" alt="Gilbert Family Foundation" link="https://gilbertfamilyfoundation.org/" newtab=true %}
 
+{% include figure.html image="/images/team/swifty-foundation.png" alt="Swifty Foundation" link="https://www.swiftyfoundation.org/" newtab=true %}
+
+{% include figure.html image="/images/team/gw-cancer-center.png" alt="GW Cancer Center American Cancer Society Institutional Research Grant" link="https://cancercenter.gwu.edu/gw-american-cancer-society-institutional-research-grant-pilot-award" newtab=true %}
+
 {% endcapture %}
 
 {% include grid.html content=content %}
